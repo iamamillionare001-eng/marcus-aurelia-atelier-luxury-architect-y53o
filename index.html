@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURELIA ATELIER — Luxury Architectural Visualization & Spatial Design Studio">
+  <title>AURELIA ATELIER — Luxury Architectural Visualization & Spatial Design Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="scene"></div>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="AURELIA ATELIER Home">
+        <span class="logo-mark">AA</span>
+        <span class="logo-text">AURELIA ATELIER</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-controls">
+        <button class="nav-btn" id="audioToggle" aria-label="Toggle UI sounds" aria-pressed="true">
+          <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+        </button>
+        <button class="nav-btn cta-btn" id="navCta">Book Consultation</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero" role="banner">
+    <div class="hero-content">
+      <div class="hero-badge">Est. 2019 · London · Milan · New York</div>
+      <h1 class="hero-title">
+        <span class="title-line">Architectural</span>
+        <span class="title-line">Visualization</span>
+        <span class="title-line accent">Elevated</span>
+      </h1>
+      <p class="hero-subtitle">We craft immersive spatial narratives for discerning clients. Brutalist honesty meets refined materiality. Every pixel, a deliberate gesture.</p>
+      <div class="hero-controls" role="group" aria-label="Lighting presets">
+        <button class="lighting-btn active" data-preset="golden" aria-pressed="true">
+          <span class="btn-glow"></span>
+          Golden Hour
+        </button>
+        <button class="lighting-btn" data-preset="twilight" aria-pressed="false">
+          <span class="btn-glow"></span>
+          Twilight
+        </button>
+        <button class="lighting-btn" data-preset="studio" aria-pressed="false">
+          <span class="btn-glow"></span>
+          Studio Daylight
+        </button>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+        <span>Scroll to explore</span>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="Studio statistics">
+      <div class="stat">
+        <span class="stat-value" data-count="147">0</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" data-count="23">0</span>
+        <span class="stat-label">International Awards</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" data-count="31">0</span>
+        <span class="stat-label">Global Clients</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" data-count="8">0</span>
+        <span class="stat-label">Years Excellence</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section work-section" id="work" aria-labelledby="workTitle">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Selected Work</span>
+          <h2 id="workTitle" class="section-title">Projects that define spatial narratives</h2>
+          <p class="section-desc">Each project begins with a question: how does light inhabit form? Our portfolio spans cultural institutions, private residences, and commercial landmarks.</p>
+        </header>
+        <div class="projects-grid" role="list" aria-label="Project showcase">
+          <article class="project-card" data-project="0" role="listitem">
+            <div class="card-inner">
+              <div class="card-media">
+                <canvas class="card-canvas" aria-hidden="true"></canvas>
+                <div class="card-overlay">
+                  <span class="card-category">Cultural Institution</span>
+                  <h3 class="card-title">Vitra Pavilion Extension</h3>
+                  <p class="card-location">Weil am Rhein, Germany</p>
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="card-excerpt">Concrete monoliths suspended in forest canopy. Brass joints catch morning light.</p>
+                <button class="card-link" aria-label="View Vitra Pavilion Extension details">View Project →</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="1" role="listitem">
+            <div class="card-inner">
+              <div class="card-media">
+                <canvas class="card-canvas" aria-hidden="true"></canvas>
+                <div class="card-overlay">
+                  <span class="card-category">Private Residence</span>
+                  <h3 class="card-title">Cliffside Retreat</h3>
+                  <p class="card-location">Big Sur, California</p>
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="card-excerpt">Living architecture carved from coastal rock. Horizon frames every room.</p>
+                <button class="card-link" aria-label="View Cliffside Retreat details">View Project →</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="2" role="listitem">
+            <div class="card-inner">
+              <div class="card-media">
+                <canvas class="card-canvas" aria-hidden="true"></canvas>
+                <div class="card-overlay">
+                  <span class="card-category">Commercial</span>
+                  <h3 class="card-title">Aesop Flagship Milan</h3>
+                  <p class="card-location">Brera District, Italy</p>
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="card-excerpt">Travertine and patinated brass. Ritualistic retail as spatial poetry.</p>
+                <button class="card-link" aria-label="View Aesop Flagship Milan details">View Project →</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="3" role="listitem">
+            <div class="card-inner">
+              <div class="card-media">
+                <canvas class="card-canvas" aria-hidden="true"></canvas>
+                <div class="card-overlay">
+                  <span class="card-category">Cultural Institution</span>
+                  <h3 class="card-title">Serpentine Summer Pavilion</h3>
+                  <p class="card-location">London, UK</p>
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="card-excerpt">Ephemeral structure exploring tension between mass and weightlessness.</p>
+                <button class="card-link" aria-label="View Serpentine Summer Pavilion details">View Project →</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="4" role="listitem">
+            <div class="card-inner">
+              <div class="card-media">
+                <canvas class="card-canvas" aria-hidden="true"></canvas>
+                <div class="card-overlay">
+                  <span class="card-category">Private Residence</span>
+                  <h3 class="card-title">Kyoto Machiya Restoration</h3>
+                  <p class="card-location">Gion District, Japan</p>
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="card-excerpt">Centuries-old timber meets contemporary intervention. Wabi-sabi preserved.</p>
+                <button class="card-link" aria-label="View Kyoto Machiya Restoration details">View Project →</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-project="5" role="listitem">
+            <div class="card-inner">
+              <div class="card-media">
+                <canvas class="card-canvas" aria-hidden="true"></canvas>
+                <div class="card-overlay">
+                  <span class="card-category">Commercial</span>
+                  <h3 class="card-title">Four Seasons Amanjena</h3>
+                  <p class="card-location">Marrakech, Morocco</p>
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="card-excerpt">Rose-hued walls, brass mashrabiya. Desert light filtered through geometry.</p>
+                <button class="card-link" aria-label="View Four Seasons Amanjena details">View Project →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Our Craft</span>
+          <h2 id="servicesTitle" class="section-title">Spatial design services</h2>
+          <p class="section-desc">From concept to realization, we orchestrate every dimension of the built environment. Our multidisciplinary approach ensures coherence across all touchpoints.</p>
+        </header>
+        <div class="services-grid">
+          <article class="service-card" data-service="0">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="service-title">Architectural Visualization</h3>
+            <p class="service-desc">Photorealistic stills, cinematic animations, and real-time interactive experiences. We translate unbuilt architecture into emotional narratives that secure approvals and inspire stakeholders.</p>
+            <ul class="service-features">
+              <li>Hero imagery & marketing collateral</li>
+              <li>Cinematic flythrough animations</li>
+              <li>Real-time WebGL walkthroughs</li>
+              <li>VR/AR immersive presentations</li>
+            </ul>
+          </article>
+          <article class="service-card" data-service="1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 class="service-title">Spatial Design Strategy</h3>
+            <p class="service-desc">Holistic spatial planning for cultural, commercial, and residential projects. We choreograph circulation, materiality, and light to create environments that resonate with human experience.</p>
+            <ul class="service-features">
+              <li>Concept development & programming</li>
+              <li>Material & lighting specification</li>
+              <li>Wayfinding & environmental graphics</li>
+              <li>Post-occupancy evaluation</li>
+            </ul>
+          </article>
+          <article class="service-card" data-service="2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+            </div>
+            <h3 class="service-title">Digital Twin Development</h3>
+            <p class="service-desc">High-fidelity digital replicas for facility management, simulation, and future-proofing. BIM-integrated models that serve the building lifecycle from construction to operation.</p>
+            <ul class="service-features">
+              <li>BIM Level 2/3 compliance</li>
+              <li>IoT sensor integration</li>
+              <li>Energy performance simulation</li>
+              <li>Asset management handover</li>
+            </ul>
+          </article>
+          <article class="service-card" data-service="3">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3 class="service-title">Lighting Design & Analysis</h3>
+            <p class="service-desc">Computational daylight modeling, artificial lighting design, and luminous atmosphere curation. We sculpt with light as a primary material, not an afterthought.</p>
+            <ul class="service-features">
+              <li>Daylight factor & glare analysis</li>
+              <li>Circadian lighting design</li>
+              <li>Custom luminaire development</li>
+              <li>Lighting control systems</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Engage</span>
+          <h2 id="contactTitle" class="section-title">Begin a dialogue</h2>
+          <p class="section-desc">Select commissions only. We partner with visionary architects, developers, and institutions who value craft over volume. Tell us about your project.</p>
+        </header>
